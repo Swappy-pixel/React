@@ -1,0 +1,26 @@
+{
+  "name": "namaste_react",
+  "version": "1.0.0",
+  "description": "This is Namaste React by Swapnil More",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swappy-pixel/React.git"
+  },
+  "keywords": [
+    "react",
+    "swapnil",
+    "react",
+    "namaste",
+    "react"
+  ],
+  "author": "Swapnil Morw",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Swappy-pixel/React/issues"
+  },
+  "homepage": "https://github.com/Swappy-pixel/React#readme"
+}
